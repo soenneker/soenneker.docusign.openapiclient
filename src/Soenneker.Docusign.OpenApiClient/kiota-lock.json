@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "6F3F168BC7670535F32CED164D08C9FF3C1C6F248DD1A0AD94F26978DEEA013C34A4CA3B8F900937D47A85DCA7CC07BA72A9D370D08FED876C3B0A4EB768BFB7",
+  "descriptionHash": "FD36B96E4EF1539116A02597C2B6E38921A76195D128B985D49F38194629A8D9B6E32B013483A55B59DA1CE16288C023BA8E046DFD2275B30E5B921136605D82",
   "descriptionLocation": "../../openapi.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "DocusignOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Docusign.OpenApiClient",
